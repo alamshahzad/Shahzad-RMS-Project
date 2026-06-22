@@ -1,0 +1,17 @@
+[
+    {
+        "items": [
+            {
+                "name": "Chicken Tikka",
+                "price": 299,
+                "quantity": 2,
+                "total": 598,
+                "order_time": "22-06-2026 01:03:42 PM"
+            }
+        ],
+        "subtotal": 598,
+        "gst": 107.64,
+        "final_total": 705.64,
+        "time": "22-06-2026 01:04:51 PM"
+    }
+]
