@@ -1,8 +1,15 @@
 [
+    {},
     {
-        "name": "Shahzad",
-        "email": "shahzad@gmail.com",
-        "country": "a",
+        "name": "Shahzad Alam",
+        "email": "shahzad123@gmail.com",
+        "country": "India",
         "password": "Sh@12345"
+    },
+    {
+        "name": "arif",
+        "email": "arif121@gmail.com",
+        "country": "India",
+        "password": "Ar@12345"
     }
 ]

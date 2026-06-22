@@ -19,7 +19,7 @@ class LogIn:
 
 
         for user in users:
-            if user["email"] == email and user["password"] == password:
+            if user.get("email") == email and user.get("password") == password:
                 print("login successfully.")
                 admin = Admin()
                 admin.admin_menu()

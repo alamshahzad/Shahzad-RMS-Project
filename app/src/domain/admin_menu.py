@@ -143,7 +143,7 @@ class Admin(Add_Item, Remove_Item, Update_Item, OrderPlace):
             "time": datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
         })
 
-    
+        self.payment.payment_mode(final_total)
         self.cart.clear()
 
     def analysis_report(self):

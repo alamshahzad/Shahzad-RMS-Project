@@ -50,10 +50,11 @@ class SignUp:
             email_exists = False
 
             for user in data:
-
-                if user["email"] == email:
+                if user.get("email") == email:
                     email_exists = True
                     break
+
+                
 
             if email_exists:
                 print("Email already registered")

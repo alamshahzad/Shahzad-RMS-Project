@@ -1,6 +1,7 @@
 from app.src.domain.menu_list import Menu
 from datetime import datetime
 from app.src.filehandling.filemanager import FileManager
+from app.src.domain.payment import Payment
 
 
 class OrderPlace(Menu):
@@ -9,6 +10,7 @@ class OrderPlace(Menu):
         super().__init__()
         self.cart = []
         self.file_manager = FileManager()
+        self.payment = Payment()
 
     def display_menu(self, menu_data):
 

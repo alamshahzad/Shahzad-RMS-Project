@@ -6,12 +6,77 @@
                 "price": 299,
                 "quantity": 2,
                 "total": 598,
-                "order_time": "22-06-2026 01:03:42 PM"
+                "order_time": "22-06-2026 03:29:52 PM"
+            },
+            {
+                "name": "Chicken Kabab",
+                "price": 350,
+                "quantity": 2,
+                "total": 700,
+                "order_time": "22-06-2026 03:29:57 PM"
             }
         ],
-        "subtotal": 598,
-        "gst": 107.64,
-        "final_total": 705.64,
-        "time": "22-06-2026 01:04:51 PM"
+        "subtotal": 1298,
+        "gst": 233.64,
+        "final_total": 1531.6399999999999,
+        "time": "22-06-2026 03:30:15 PM"
+    },
+    {
+        "items": [
+            {
+                "name": "Manchurian",
+                "price": 150,
+                "quantity": 2,
+                "total": 300,
+                "order_time": "22-06-2026 03:36:56 PM"
+            },
+            {
+                "name": "Spring Roll",
+                "price": 180,
+                "quantity": 2,
+                "total": 360,
+                "order_time": "22-06-2026 03:36:59 PM"
+            },
+            {
+                "name": "Butter Chicken",
+                "price": 450,
+                "quantity": 2,
+                "total": 900,
+                "order_time": "22-06-2026 03:37:11 PM"
+            },
+            {
+                "name": "Chicken Fried",
+                "price": 350,
+                "quantity": 3,
+                "total": 1050,
+                "order_time": "22-06-2026 03:37:16 PM"
+            }
+        ],
+        "subtotal": 2610,
+        "gst": 469.79999999999995,
+        "final_total": 3079.8,
+        "time": "22-06-2026 03:37:34 PM"
+    },
+    {
+        "items": [
+            {
+                "name": "Manchurian",
+                "price": 150,
+                "quantity": 2,
+                "total": 300,
+                "order_time": "22-06-2026 03:44:01 PM"
+            },
+            {
+                "name": "Dum Aloo",
+                "price": 180,
+                "quantity": 2,
+                "total": 360,
+                "order_time": "22-06-2026 03:44:17 PM"
+            }
+        ],
+        "subtotal": 660,
+        "gst": 118.8,
+        "final_total": 778.8,
+        "time": "22-06-2026 03:44:51 PM"
     }
 ]
